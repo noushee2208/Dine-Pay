@@ -1,0 +1,3 @@
+@echo off
+echo Opening Restaurant Billing System in your default browser...
+start "" "%~dp0src\main\resources\static\index.html"
